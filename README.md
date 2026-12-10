@@ -17,7 +17,7 @@
 | **Gold & jewelry store** | Prices computed from the live daily gold rate and pushed to open pages in real time, payments, SMS one-time-password login, mobile admin panel. | Node.js, Docker |
 | **Multilingual corporate site** | One codebase, two domains, four languages (Persian RTL, English, Russian, Chinese), hardened and SEO-tested. | Astro, Node.js |
 
-Also: rain prediction and US used-car price models (~85% accuracy), and **[Small Steps](https://github.com/mahdighdev-lang/small-steps)**, a [live](https://small-steps-10052.firebaseapp.com) Firebase productivity app tested end to end with Playwright.
+Also: rain prediction and US used-car price models (~85% accuracy), and **[Small Steps](https://github.com/mahdighdev-lang/small-steps)**, a [live](https://small-steps-10052.web.app) Firebase productivity app tested end to end with Playwright.
 
 ---
 
