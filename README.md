@@ -2,7 +2,7 @@
 
 **Full-Stack & AI Developer.** I take products from idea to live users: production web apps, cross-platform desktop apps, and AI that runs **fully offline** on everyday hardware.
 
-📍 Tehran, Iran · 🌍 Open to remote work & relocation · 💼 [LinkedIn](https://www.linkedin.com/in/mohammad-mahdi-ghafari) · ✉️ mahdi.gh.dev@gmail.com
+📍 Tehran, Iranb · 💼 [LinkedIn](https://www.linkedin.com/in/mohammad-mahdi-ghafari) · ✉️ mahdi.gh.dev@gmail.com
 
 ---
 
